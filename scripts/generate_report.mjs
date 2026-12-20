@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const API_BASE = "https://integrate.api.nvidia.com/v1";
-const MODEL_CHAIN = ["nvidia/nemotron-3-ultra-550b-a55b"];
+const MODEL_CHAIN = ["nvidia/nemotron-3.5-lightning-30b-a3b", "nvidia/nemotron-3-ultra-550b-a55b"];
 const MAX_TOKENS = 16384;
 const TIMEOUT_MS = 480000;
 const MAX_RETRIES = 3;
